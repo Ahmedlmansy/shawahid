@@ -100,7 +100,7 @@ export default function Slider() {
               <div className="contentSlider d-flex flex-column gap-4 w-100">
                 {/* Logo Animation */}
                 <motion.div
-                  className="imgddSlider"
+                  className="imgddSlider "
                   key={`logo-${activeIndex}`}
                   initial={{ opacity: 0, y: -50 }}
                   animate={{ opacity: 1, y: 0 }}

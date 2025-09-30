@@ -4,8 +4,8 @@ export default function Servies() {
   return (
     <div className="serviesContent p-5" id="Servies">
       <div className="text-center">
-        <h2 className="titleServies text-light">خدماتنا</h2>
-        <p className="subTitleServies text-light">
+        <h2 className="titleServies text-light ">خدماتنا</h2>
+        <p className="subTitleServies text-light ">
           نقدم مجموعة شاملة من الخدمات لتلبية جميع احتياجاتك في مجال التشطيبات
           الداخلية والخارجية.
         </p>
